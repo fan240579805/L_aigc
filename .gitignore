@@ -1,4 +1,5 @@
 # 依赖目录
+tech_share_hono_supabase/
 node_modules/
 .pnpm-store/
 .npm/
