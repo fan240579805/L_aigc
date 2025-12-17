@@ -1,0 +1,23 @@
+# 忽略 node_modules 目录
+node_modules/
+
+# 忽略日志文件
+*.log
+npm-debug.log*
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略 IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略临时文件
+*.tmp
+*.temp
+
+# 保留原始 docx 文件，但可以选择忽略生成的 md 文件
+# *.md

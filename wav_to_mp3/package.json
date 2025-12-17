@@ -1,0 +1,25 @@
+{
+  "name": "wav-to-mp3-converter",
+  "version": "1.0.0",
+  "description": "纯 Node.js 实现的 WAV 转 MP3 工具",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "convert": "node index.js"
+  },
+  "keywords": [
+    "wav",
+    "mp3",
+    "audio",
+    "converter",
+    "lame"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {
+    "lamejs": "^1.2.0"
+  }
+}

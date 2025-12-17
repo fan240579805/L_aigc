@@ -1,0 +1,21 @@
+{
+  "name": "docx-to-markdown-converter",
+  "version": "1.0.0",
+  "description": "将 docx 文档转换为 Markdown 格式",
+  "main": "converter.js",
+  "scripts": {
+    "start": "node converter.js",
+    "convert": "node converter.js"
+  },
+  "keywords": [
+    "docx",
+    "markdown",
+    "converter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mammoth": "^1.6.0",
+    "turndown": "^7.1.2"
+  }
+}

@@ -1,0 +1,83 @@
+# 依赖目录
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# 媒体文件
+*.mp3
+*.wav
+*.mp4
+*.avi
+*.mov
+*.flv
+*.wmv
+*.mkv
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.wma
+
+# 图片文件（如果需要忽略）
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.svg
+# *.webp
+
+# 文档文件
+*.docx
+*.doc
+*.pdf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# 日志文件
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 构建输出
+dist/
+build/
+.output/
+.vercel/
+.netlify/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 操作系统文件
+Thumbs.db
+Desktop.ini
+
+# 其他
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
